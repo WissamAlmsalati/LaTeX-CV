@@ -1,0 +1,146 @@
+% WissamAldeen Almsillati — CV. Engine: Tectonic (xetex). Compile: tectonic cv.tex
+\documentclass[10.5pt]{article}
+
+\usepackage[margin=0.7in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{parskip}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{marvosym} % safe Type1 symbols (Tectonic 0.16.9 SIGABRTs on fontawesome5's OTF)
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+% ---------- styling ----------
+\definecolor{rule}{gray}{0.55}
+\hypersetup{colorlinks=true, urlcolor=black, linkcolor=black}
+\titleformat{\section}{\large\bfseries\scshape}{}{0em}{}[\color{rule}\titlerule]
+\titlespacing*{\section}{0pt}{10pt}{4pt}
+\setlist[itemize]{leftmargin=1.3em, topsep=1pt, itemsep=1pt, parsep=0pt}
+
+% entry: #1 role  #2 org  #3 dates  #4 location
+\newcommand{\cventry}[4]{%
+  \textbf{#1} \hfill \textit{#3}\\
+  \textit{#2} \hfill #4 \par\vspace{2pt}%
+}
+
+% ---------- content ----------
+\begin{document}
+
+% ---- header ----
+{\LARGE\bfseries WissamAldeen Almsillati}\par\vspace{1pt}
+{\large Software Engineer specialized in Mobile App Development (Flutter)}\par\vspace{3pt}
+\small
+\Mundus\ Tripoli, Libya \quad
+\href{tel:+218910222996}{\Mobilefone\ (+218) 910222996} \quad
+\href{mailto:wissamalmsalati@gmail.com}{\Letter\ wissamalmsalati@gmail.com} \quad
+\href{https://wissam.ly}{\Mundus\ wissam.ly} \quad
+\href{https://www.linkedin.com/in/wissamalmsalati}{LinkedIn: Wissam Almsalati} \quad
+\href{https://wa.me/218910222996}{WhatsApp}
+
+\vspace{2pt}
+Libyan \quad\textbar\quad Male \quad\textbar\quad b.\ 04/06/2002, Mesallata (Libya) \quad\textbar\quad Tripoli, Tajura, Bair al austa milad
+\normalsize
+
+\section{About Me}
+Software Engineer specialized in Mobile App Development. I focus on building
+high-quality applications using Flutter, with experience in creating efficient
+and user-friendly mobile solutions for corporate environments.
+
+\section{Work Experience}
+\cventry{Deployment \& DevOps Engineer}{Masarat for Financial Technology}{01/01/2026 -- Current}{Tripoli, Libya}
+\begin{itemize}
+  \item Manage and streamline the software deployment process for financial technology platforms to ensure high availability and stability.
+  \item Configure and maintain production environments and servers for secure financial transactions.
+  \item Collaborate with development teams to troubleshoot deployment issues and optimize system performance.
+  \item Ensure the security and integrity of deployed applications within a sensitive financial infrastructure.
+\end{itemize}
+
+\cventry{Mobile Developer \& DevOps Manager}{Octobits --- Independent Software Team}{Nov 2025 -- Present}{Remote}
+\begin{itemize}
+  \item \textbf{Mobile}
+    \begin{itemize}
+      \item Design and ship cross-platform Flutter apps, owning features from UI to store release.
+      \item Integrate REST APIs, manage app state, and tune performance for a smooth user experience.
+      \item Scope, build, and iterate on client products with the independent team.
+    \end{itemize}
+  \item \textbf{DevOps}
+    \begin{itemize}
+      \item Design and manage CI/CD pipelines and workflows to automate build, test, and release.
+      \item Maintain deployment workflows and environments so releases stay reliable and repeatable.
+      \item Organize the team's branching, review, and release process to keep delivery predictable.
+    \end{itemize}
+\end{itemize}
+
+\cventry{App Developer}{Arab Tech for Information Technology}{15/09/2025 -- 31/12/2025}{Tripoli, Libya}
+\begin{itemize}
+  \item Focus on mobile application development and enhance the user interface (UI) for better user engagement.
+  \item Contribute to the development and feature optimization of a specialized mobile application.
+  \item Collaborate with design and backend teams to ensure seamless integration and app performance.
+  \item Apply modern mobile development practices to improve overall functionality and stability.
+\end{itemize}
+
+\cventry{App Developer}{Umbrella}{19/12/2024 -- 31/08/2025}{Tripoli, Libya}
+\begin{itemize}
+  \item Developed and enhanced mobile applications using the Flutter framework.
+  \item Contributed to the development of internal corporate applications and e-service solutions.
+  \item Participated in the full development lifecycle, including UI design, API integration, and testing.
+  \item Collaborated with the technical team to deliver high-quality electronic service platforms.
+\end{itemize}
+
+\section{Education and Training}
+\cventry{Bachelor of Software Engineering}{University of Tripoli}{21/12/2021 -- 15/09/2025}{Tripoli, Libya}
+\begin{itemize}
+  \item \textbf{Graduation Project (voluntary):} Libyan Scouts Management System --- a comprehensive platform to manage scouting Troops, Units, and Commissions across Libya.
+  \item \textbf{Technologies:} Flutter (mobile), Next.js (web frontend), Laravel (backend API), PostgreSQL (database).
+  \item \textbf{Core subjects:} Software Design, Software Quality Assurance (SQA), Data Structures and Algorithms, Software Reuse, Operating Systems.
+  \item \textbf{Programming languages:} Dart, TypeScript (Next.js), PHP (Laravel). \quad EQF level 6.
+\end{itemize}
+
+\cventry{Certificate in Mobile App Development}{Libyan Academy for Telecom and Informatics}{}{}
+\begin{itemize}
+  \item Bootcamp focused on mobile app development with Flutter, Kotlin, and Node.js.
+\end{itemize}
+
+\cventry{Foundations of Project Management}{Google (via Coursera)}{Apr 2024}{}
+\begin{itemize}
+  \item Course 1 of 7 in the Google Project Management program; completed with a grade of 90.34\%.
+\end{itemize}
+
+\cventry{The Complete 2022 Flutter \& Dart Development Course (Arabic)}{Udemy}{}{}
+\begin{itemize}
+  \item Comprehensive Flutter and Dart development course (Arabic) --- \href{https://www.udemy.com/certificate/UC-9d3fdb0f-8b48-44c4-932c-4956c2770d9c/}{view certificate}.
+\end{itemize}
+
+\section{Technical Projects}
+\textbf{EasyWash} --- \href{https://linktr.ee/easywashly}{linktr.ee/easywashly}. A laundry-services app that lets customers request pickup and delivery, choose services, track order status, and pay --- turning laundry into a one-tap, reliable experience.
+
+\vspace{2pt}
+\textbf{Alezdehar Store} --- \href{https://alezdeehar.ly/}{alezdeehar.ly}. A dessert-ordering website for sweets, cakes, and chocolates: browse products, view details, customize orders, and check out through a clean, enjoyable interface.
+
+\vspace{2pt}
+\textbf{Arena --- Sports Federations Management System}. A platform to run sports federations end to end: manage clubs, teams, and members, schedule matches and events, track standings and results, and streamline communication and documentation across the federation.
+
+\vspace{2pt}
+\textbf{Spor App} --- Flutter. A mobile app that simplifies booking sports fields: browse nearby fields, check real-time availability and prices, and reserve a time slot in just a few steps through a smooth, user-friendly flow.
+
+\vspace{2pt}
+\textbf{FLL Management System} --- Flutter, Next.js, Laravel, PostgreSQL. A logistics and shipping platform for international shipping companies, covering the full flow from receiving shipments abroad to local delivery, with real-time tracking, documentation, and streamlined communication.
+
+\vspace{2pt}
+\textbf{Waedou --- Libyan Scouts Management System} (graduation project). A platform to organize scouting Troops, Units, and Commissions across Libya; built with Flutter, Next.js, Laravel, and PostgreSQL.
+
+\section{Skills}
+\textbf{Technical:} Software Development, Software Engineering, Systems Analysis, Software Design Patterns, Object-Oriented Programming (OOP), SQL, MySQL, Git, Java.
+
+\vspace{2pt}
+\textbf{Soft:} Problem Solving, Analytical Thinking.
+
+\section{Language Skills}
+\textbf{Arabic} --- mother tongue. \quad
+\textbf{English} --- Understanding B2 / Speaking B1 / Writing B2 (Independent user).
+
+\end{document}
